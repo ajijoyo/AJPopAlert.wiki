@@ -1,4 +1,4 @@
-#AJPopAction
+# AJPopAction
 
 inheritance a `AJPopAction` to custom Action button 
 > Keep in mind, `AJPopAction` is inherintance a `UIControl`
