@@ -1,7 +1,19 @@
-# AJPopAction
+# PopAction
 
-inheritance a `AJPopAction` to custom Action button 
-> Keep in mind, `AJPopAction` is inherintance a `UIControl`
+## Usage
+By Default `PopAction` using `NSAttributedString`, but there is 2 way to inital AJPopAction : 
+### 1. Using Init title a `String`
+If you initial using type `String` it will set by default `font` to `systemFont(ofSize: 14)` and `foregroundColor` to `UIColor.darkText`  
+
+### 2. Using Init title a `NSAttributedString`
+If you initial using type `NSAttributedString` you have full control for styling textlabel.  
+
+
+## Custom PopAction
+`PopAction` is inheritance from `AJPopAction`  
+You should inheritance a `AJPopAction` to create your custom action  
+> Keep in mind, `AJPopAction` is inherintance a `UIControl`   
+
 example : 
 ### 1. Create file at `AJPopAction`
 ```swift
@@ -31,6 +43,8 @@ class CustomButton : AJPopAction {
 ```
 
 ### 2. Decleration `AJPopActionHandler`
+
+`AJPopActionHandler` is callback with parameter a `UIViewController`
 
 ```swift
 let button = CustomButton()
